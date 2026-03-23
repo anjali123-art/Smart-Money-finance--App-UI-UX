@@ -1,0 +1,25 @@
+              SMART MONEY FINANCE APP  
+  
+PROBLEM STATEMENT :
+                      Nowadays, budgeting is the main circumstance around the society.A man on the street maintaining  different types of financial apps and made different transactions in unique ways.
+                                  But the problem is ,per day there will be takes place huge transactions to huge people from a person.By this process we even consider our transaction limit and also forgotten how much amount of money would be transferred to whom.
+                This project is aiming for the sake of people and it helps users easily record,monitor,analyse their expenses,enabling better financial awarness and decision making.
+USER FLOW :
+                   This application is made in a simple and easy to understand for common people by seeing the feature.
+1. The user opens the app a splash screen opens.
+2. Then,the login screen opens by the details of e-mail and password.
+3.After the login screen verification,dashboard screen will open .
+4.In dashboard screen,user get the information about the balance ,income ,expense and also get the trasaction date,time,how much amount will be transfered&to whom it will be trasfered and after that transaction how much  balance  will be remaining.
+5. In "add expense screen" user fill up the details how much user spent on which category/sector and it helps the user to be accurate in money transaction indetailed.
+6. Montly analytics ,in each month how much money user spent on which category represents in graphical method.
+7. In setting screen , user need to add the profile  with name and for user convinience to edit profile details separately,to change password.
+
+KEY DESIGN DECISIONS :
+The design focuses on simplicity, clarity, and usability:
+A clean and minimal interface is used to avoid confusion and improve user experience.
+Consistent color scheme (blue for primary actions, red for expenses) helps users quickly understand information.
+Clear typography ensures readability across all screens.
+Logical navigation flow allows users to move easily between screens without difficulty.
+Input fields and buttons are designed with rounded corners to create a modern and friendly look.
+Important information such as total balance and expenses is highlighted for quick access.
+The app is designed to minimize user effort, making expense tracking fast and efficient
